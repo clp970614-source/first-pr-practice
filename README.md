@@ -1,6 +1,6 @@
 # First PR Practice
 
-This is a small practice repository for shiping your first pull request.
+This is a small practice repository for shipping your first pull request.
 
 ## What's here
 
